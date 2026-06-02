@@ -1,0 +1,113 @@
+{% extends 'model.html' %}
+
+{% block title %}About Us - City Science{% endblock %}
+
+{% block style %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles/about-team.css') }}">
+{% endblock %}
+
+{% block content %}
+    {% include 'sub_header.html' %}
+    <main>
+        <!-- Team Section -->
+        <section class="about-section">
+            <div class="container">
+                <div class="about-header">
+                    <h1 class="about-title">Our Team</h1>
+                    <p class="about-subtitle">
+                        Passionate explorers of the cosmos, united by the mission of making the universe more accessible through technology and interactive education.
+                    </p>
+                </div>
+    
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-photo"><img src="{{ url_for('static', filename='assets/jf.jpeg') }}" alt="Profile Picture"></div>
+                        <h3 class="member-name">João Fellipe Coutinho Athayde</h3>
+                        <p class="member-role">Developer & AI Researcher</p>
+                        <p class="member-description">
+                            I am João Fellipe Coutinho Athayde, 15 years old. I started programming at the age of nine and have been studying Artificial Intelligence, Deep Learning, and systems development ever since. I founded the Mind Forge Society and participate in programming and research projects, always seeking to learn and share knowledge.
+                        </p>
+                        <div class="member-links">
+                            <a href="https://www.linkedin.com/in/fellipe-athayde-990281303" target="_blank">LinkedIn</a>
+                            <a href="https://instagram.com/athayde.fellippe" target="_blank">Instagram</a>
+                        </div>
+                    </div>
+    
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <img src="{{ url_for('static', filename='assets/lr.jpeg') }}" alt="Marcos Lázaro Romão Silveira">
+                        </div>
+                        <h3 class="member-name">Marcos Lázaro Romão Silveira</h3>
+                        <p class="member-role">Electrical Engineer & Researcher</p>
+                        <p class="member-description">
+                            Electrical and Electronic Engineering student focusing on Computer Engineering. Passionate about technological innovation and developing AI-driven solutions. 25 years old, currently studying Electrical Engineering at Fluminense Federal University (UFF).
+                        </p>
+                        <div class="member-links">
+                            <a href="http://linkedin.com/in/lazarobrr" target="_blank">LinkedIn</a>
+                            <a href="https://instagram.com/lazarobrr" target="_blank">Instagram</a>
+                        </div>
+                    </div>
+    
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <img src="{{ url_for('static', filename='assets/lourenco.jpg') }}" alt="Lorenzo Silva">
+                        </div>
+                        <h3 class="member-name">Lorenzo Silva</h3>
+                        <p class="member-role">Neuroscientist & Researcher</p>
+                        <p class="member-description">
+                            23-year-old Neuroscience student and researcher dedicated to understanding brain mechanisms and their applications in technology, health, and human behavior. Focused on uniting science and innovation to advance understanding of the mind and develop intelligent solutions.
+                        </p>
+                        <div class="member-links">
+                            <a href="https://www.instagram.com/lourenco_jsilva?igsh=MXRleTVycHBmOXlvbA==" target="_blank">Instagram</a>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <img src="{{ url_for('static', filename='assets/edilaine.jpg') }}" alt="Edilaine Rocha">
+                        </div>
+                        <h3 class="member-name">Edilaine Rocha</h3>
+                        <p class="member-role">Journalist</p>
+                        <p class="member-description">
+                            23-year-old journalist passionate about geopolitics and international relations. I believe knowledge is key to understanding the world and its nuances. Curious and eager to learn, I share stories that inspire reflection and insight.
+                        </p>
+                        <div class="member-links">
+                            <a href="https://www.instagram.com/edilaineeerocha?igsh=MTV4aW1nNW1peWIxbA%3D%3D" target="_blank">Instagram</a>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <img src="{{ url_for('static', filename='assets/ana_beatriz.jpg') }}" alt="Ana Beatriz Costa Alves">
+                        </div>
+                        <h3 class="member-name">Ana Beatriz Costa Alves</h3>
+                        <p class="member-role">Student</p>
+                        <p class="member-description">
+                            20-year-old student preparing for university entrance exams while exploring Information Technology. Motivated to grow academically and professionally, aiming to build a solid career path in technology.
+                        </p>
+                        <div class="member-links">
+                            <a href="https://www.linkedin.com/in/ana-beatriz-costa-87ba0a351" target="_blank">LinkedIn</a>
+                            <a href="https://instagram.com/ana_triz.a" target="_blank">Instagram</a>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <img src="{{ url_for('static', filename='assets/liz_helena.jpg') }}" alt="Liz Helena Santana da Silva">
+                        </div>
+                        <h3 class="member-name">Liz Helena Santana da Silva</h3>
+                        <p class="member-role">Designer & Future Urban Architect</p>
+                        <p class="member-description">
+                            22 years old, passionate about design and urban architecture. Currently studying and preparing for a career in urban planning and creative projects, always seeking innovation and aesthetic excellence.
+                        </p>
+                        <div class="member-links">
+                            <a href="https://www.instagram.com/l.i.z_h?igsh=bmdkNzFrMGJkeTIx&utm_source=qr" target="_blank">Instagram</a>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+    </main>
+{% endblock %}
